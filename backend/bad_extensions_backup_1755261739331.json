@@ -1,0 +1,40 @@
+[
+  {
+    "_id": "689f0b93ca3979c8e6ed10a2",
+    "store": "chrome",
+    "extensionId": "ext1",
+    "name": "Sample Extension",
+    "developer": "Test Dev",
+    "permissions": [],
+    "rating": 4.5,
+    "users": 1000,
+    "categories": [],
+    "keywordsMatched": [],
+    "riskScore": 0,
+    "riskLabel": "low",
+    "rulesFired": [],
+    "lastChangeSummary": [],
+    "__v": 0,
+    "createdAt": "2025-08-15T10:27:31.629Z",
+    "updatedAt": "2025-08-15T10:27:31.629Z"
+  },
+  {
+    "_id": "689f0b93ca3979c8e6ed10a3",
+    "store": "firefox",
+    "extensionId": "ext2",
+    "name": "Another Extension",
+    "developer": "Mozilla",
+    "permissions": [],
+    "rating": 4,
+    "users": 500,
+    "categories": [],
+    "keywordsMatched": [],
+    "riskScore": 0,
+    "riskLabel": "medium",
+    "rulesFired": [],
+    "lastChangeSummary": [],
+    "__v": 0,
+    "createdAt": "2025-08-15T10:27:31.633Z",
+    "updatedAt": "2025-08-15T10:27:31.633Z"
+  }
+]
